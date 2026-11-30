@@ -1,6 +1,6 @@
 # Olá, eu sou o Gustavo Marques 👋
 
-Estudante de Engenharia de Software em São Luís (MA). Trabalho com manutenção de computadores e hardware desde 2025 e estudo programação com conhecimentos atualmente em python e desenvolvimento web. Estou buscando oportunidades em São Luís, presenciais, híbridas ou remotas, para aplicar meus conhecimentos em projetos reais.
+Estudante de Engenharia de Software em São Luís (MA). Trabalho com manutenção de computadores e hardware desde 2025 e atualmente estudo programação em Python e desenvolvimento web, mas busco me aprofundar no back end. Estou buscando oportunidades em São Luís, presenciais, híbridas ou remotas, para aplicar meus conhecimentos em projetos reais.
 
 ## 🛠️ Tecnologias
 
@@ -13,7 +13,7 @@ Estudante de Engenharia de Software em São Luís (MA). Trabalho com manutençã
 
 ## 💼 Experiência
 
-**Técnico** · JR Games e Infor (abril de 2025 até hoje)
+**Técnico de hardware de informática** · JR Games e Infor (abril de 2025 até hoje)
 Conserto de controles de videogame, notebooks e computadores, com diagnóstico de defeitos de software e hardware, troca de peças e manutenção.
 
 ## 🎓 Formação
@@ -24,6 +24,7 @@ Conserto de controles de videogame, notebooks e computadores, com diagnóstico d
 
 - Introduction to HTML, CSS, & JavaScript · IBM (Coursera), outubro de 2026
 - JavaScript Basics · University of California, Davis (Coursera), outubro de 2026
+- Design de Experiência e Prototipação · Coursera, setembro de 2026: fundamentos de UX/UI para criar interfaces intuitivas, acessíveis e centradas no usuário, da pesquisa à prototipação
 
 ## 📫 Contato
 
