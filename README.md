@@ -1,6 +1,6 @@
 # Olá, eu sou Gustavo Marques 👋
 
-Estudante de Engenharia de Software em São Luís (MA). Trabalho com manutenção de computadores e hardware desde 2025 e atualmente estudo programação em Python e desenvolvimento web, mas busco me aprofundar no back end. Estou buscando oportunidades em São Luís, presenciais, híbridas ou remotas, para aplicar meus conhecimentos em projetos reais.
+Estudante de Engenharia de Software em São Luís (MA). Trabalho com manutenção de computadores e hardware desde 2025 e atualmente estudo programação em Python e desenvolvimento web, busco me aprofundar em Back End e IA. Estou buscando oportunidades em São Luís, presenciais, híbridas ou remotas, para aplicar meus conhecimentos em projetos reais.
 
 ## 🛠️ Tecnologias
 
