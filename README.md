@@ -1,8 +1,8 @@
 # Olá, eu sou o Gustavo Marques 👋
 
-Estudante de Engenharia de Software na Uniceuma, em São Luís (MA). Trabalho com manutenção de computadores e hardware desde 2025 e estudo programação com foco em desenvolvimento web e Python.
+Estudante de Engenharia de Software em São Luís (MA). Trabalho com manutenção de computadores e hardware desde 2025 e estudo programação com conhecimentos atualmente em python e desenvolvimento web. Estou buscando oportunidades em São Luís, presenciais, híbridas ou remotas, para aplicar meus conhecimentos em projetos reais.
 
-## 🛠️ Tecnologias que estudo e uso
+## 🛠️ Tecnologias
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -13,7 +13,7 @@ Estudante de Engenharia de Software na Uniceuma, em São Luís (MA). Trabalho co
 
 ## 💼 Experiência
 
-**Assistente técnico** · JR Games e Infor (abril de 2025 até hoje)
+**Técnico** · JR Games e Infor (abril de 2025 até hoje)
 Conserto de controles de videogame, notebooks e computadores, com diagnóstico de defeitos de software e hardware, troca de peças e manutenção.
 
 ## 🎓 Formação
@@ -30,5 +30,3 @@ Conserto de controles de videogame, notebooks e computadores, com diagnóstico d
 - LinkedIn: [linkedin.com/in/luis-gustavo-marques-744b6837b](https://www.linkedin.com/in/luis-gustavo-marques-744b6837b/)
 - E-mail: [devgustavomarques27@gmail.com](mailto:devgustavomarques27@gmail.com)
 - Telefone: (98) 98600-7638
-
-Estou buscando oportunidades em São Luís, presenciais, híbridas ou remotas, para aplicar meus conhecimentos em projetos reais.
