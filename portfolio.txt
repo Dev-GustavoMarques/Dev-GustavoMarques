@@ -7,7 +7,7 @@ Telefone: (98) 98600-7638
 
 SOBRE
 
-Sou estudante de Engenharia de Software na Uniceuma, com início do curso em agosto de 2026. Desde abril de 2025 tenho experiência prática com manutenção de computadores e hardware, e atualmente estudo programação em Python e desenvolvimento web, mas busco me aprofundar em Back End e IA. Busco uma oportunidade para aplicar meus conhecimentos em projetos reais, em São Luís, de forma presencial, híbrida ou remota.
+Sou estudante de Engenharia de Software na Uniceuma, com início do curso em agosto de 2026. Desde abril de 2025 tenho experiência prática com manutenção de computadores e hardware, e atualmente estudo programação em Python e desenvolvimento web, mas busco me aprofundar no back end. Busco uma oportunidade para aplicar meus conhecimentos em projetos reais, em São Luís, de forma presencial, híbrida ou remota.
 
 EXPERIÊNCIA
 
@@ -27,4 +27,4 @@ Em setembro de 2026 concluí também o curso Design de Experiência e Prototipa�
 
 HABILIDADES
 
-Tenho conhecimento em Python, JavaScript, HTML e CSS, Git e GitHub, além de resolução de problemas, conserto de computadores e de controles de videogame e assistência técnica. Tenho inglês intermediário.
+Tenho conhecimento em Python, JavaScript, React, HTML e CSS, Git e GitHub, além de resolução de problemas, conserto de computadores e de controles de videogame e assistência técnica. Tenho inglês intermediário.
