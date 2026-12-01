@@ -18,7 +18,7 @@ Estudante de Engenharia de Software em São Luís (MA). Trabalho com manutençã
 Conserto de controles de videogame, notebooks e computadores, com diagnóstico de defeitos de software e hardware, troca de peças e manutenção.
 - Atendia clientes presencialmente, registrando os equipamentos recebidos e o relato do problema.
 - Fazia o fluxo de ordens de serviço: abria a OS, registrava cada equipamento e acompanhava o status até a entrega ou a retirada.
-- Organizava o atendimento em conjunto com outro técnico, mantendo os prazos e o status dos consertos atualizados.
+- Organizava o atendimento em equipe com outro técnico, mantendo os prazos e o status dos consertos atualizados.
 
 ## 🎓 Formação
 
