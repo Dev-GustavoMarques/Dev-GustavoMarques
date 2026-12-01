@@ -1,4 +1,4 @@
-# Olá, meu nome é Gustavo Marques 👋
+# Olá, eu sou o Gustavo Marques 👋
 
 Estudante de Engenharia de Software em São Luís (MA). Trabalho com manutenção de computadores e hardware desde 2025 e atualmente estudo programação em Python e desenvolvimento web, mas busco me aprofundar no back end. Estou buscando oportunidades em São Luís, presenciais, híbridas ou remotas, para aplicar meus conhecimentos em projetos reais.
 
@@ -16,6 +16,9 @@ Estudante de Engenharia de Software em São Luís (MA). Trabalho com manutençã
 
 **Técnico de hardware de informática** · JR Games e Infor (abril de 2025 até hoje)
 Conserto de controles de videogame, notebooks e computadores, com diagnóstico de defeitos de software e hardware, troca de peças e manutenção.
+- Atendia clientes presencialmente, registrando os equipamentos recebidos e o relato do problema.
+- Fazia o fluxo de ordens de serviço: abria a OS, registrava cada equipamento e acompanhava o status até a entrega ou a retirada.
+- Organizava o atendimento sozinho, mantendo os prazos e o status dos consertos atualizados.
 
 ## 🎓 Formação
 
