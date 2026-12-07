@@ -37,6 +37,7 @@ Resolução de problemas, trabalho em equipe, conserto de computadores e de cont
 
 ## 📫 Contato
 
+- Portfólio: https://dev-gustavomarques.github.io
 - LinkedIn: [linkedin.com/in/luis-gustavo-marques-744b6837b](https://www.linkedin.com/in/luis-gustavo-marques-744b6837b/)
 - E-mail: [devgustavomarques27@gmail.com](mailto:devgustavomarques27@gmail.com)
 - Telefone: (98) 98600-7638
