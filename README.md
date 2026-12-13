@@ -30,6 +30,7 @@ Resolução de problemas, trabalho em equipe, conserto de computadores e de cont
 
 ## 📜 Certificações
 
+- **Python Basics** · University of Michigan (Coursera), dezembro de 2026 · [ver certificado](https://www.coursera.org/account/accomplishments/records/LEOO5H4UEEYE)
 - **Maratona de Programação** · Uniceuma, Oxygeni Hub e TechX, outubro de 2026: participação em 4 horas de prática, em que foram testados conhecimentos de lógica de programação com Python
 - **Introduction to HTML, CSS, & JavaScript** · IBM (Coursera), outubro de 2026 · [ver certificado](https://www.coursera.org/account/accomplishments/records/RJ576O3U0Z1F)
 - **JavaScript Basics** · University of California, Davis (Coursera), outubro de 2026 · [ver certificado](https://www.coursera.org/account/accomplishments/records/9TPP955F2AJR)
