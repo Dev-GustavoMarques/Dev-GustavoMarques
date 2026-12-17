@@ -9,7 +9,7 @@
   <a href="https://portfolio-gustavomarques.vercel.app/portfolio.pdf"><img alt="Baixar currículo em PDF" src="https://img.shields.io/badge/Curr%C3%ADculo_(PDF)-0A0A0B?style=for-the-badge&logo=adobeacrobatreader&logoColor=FFB000&color=0A0A0B"></a>
 </p>
 
-<img src="assets/numeros.png" alt="Experiência desde 2025, 5 certificações, 2 projetos" width="100%">
+<img src="assets/numeros.png" alt="Experiência desde 2025, 6 certificações, 2 projetos" width="100%">
 
 ## Sobre mim
 
@@ -65,6 +65,7 @@ Hardware: conserto de computadores e de controles de videogame, assistência té
 
 ## Certificações
 
+- **React Basics** · Meta (Coursera), dezembro de 2026 · [ver certificado](https://www.coursera.org/account/accomplishments/verify/53EJ2EOOSV8J)
 - **Python Basics** · University of Michigan (Coursera), dezembro de 2026 · [ver certificado](https://www.coursera.org/account/accomplishments/records/LEOO5H4UEEYE)
 - **Maratona de Programação** · Uniceuma, Oxygeni Hub e TechX, outubro de 2026: participação em 4 horas de prática, em que foram testados conhecimentos de lógica de programação com Python
 - **Introduction to HTML, CSS, & JavaScript** · IBM (Coursera), outubro de 2026 · [ver certificado](https://www.coursera.org/account/accomplishments/records/RJ576O3U0Z1F)
@@ -78,4 +79,4 @@ Hardware: conserto de computadores e de controles de videogame, assistência té
 - E-mail: [devgustavomarques27@gmail.com](mailto:devgustavomarques27@gmail.com)
 - Telefone: (98) 98600-7638
 
-<sub>Atualizado em dezembro de 2026</sub>
+<sub>Atualizado em 17 de dezembro de 2026</sub>
